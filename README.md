@@ -20,7 +20,7 @@ Arduino, Pololu LIS3MDL magnetometer and LSM6 IMU, steering servo, solenoid valv
 - `magnetometercalibration/`: min/max calibration sketch; its output values are pasted into the main sketch
 
 ## My role
-[What you wrote versus what teammates built. Example: "I wrote the firmware and calibration sketch; teammates built the pneumatic hopper and chassis." Only say what is true.]
+Integrated the robot's PI control; teammates responsible for mechanical components of the robot (propulsion design,  weight distribution, etc.) & electrical components (arduino wiring, battery & solenoid testing, electrical schematics, etc.).
 
 ## Challenge
 The solenoid corrupted magnetometer readings. I added a blanking window after each fire and a median filter on the heading.
